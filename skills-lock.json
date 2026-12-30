@@ -1,689 +1,703 @@
 {
-  "version": 1,
   "skills": {
     "agent-browser": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/agent-browser/SKILL.md",
-      "computedHash": "79add54dd6de82a262a88c94744d7decde000159c1d7f67c78eb9d4e523d54bb"
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
     },
     "animation-vocabulary": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "9c7f01918f4bacf2378c8644155f3cfc875244afba6047feac7e1bda8b65eefd",
       "skillPath": "skills/animation-vocabulary/SKILL.md",
-      "computedHash": "280c6688ef2568ad92f40c4dc638f0cc5cde0f49bdd6debd097410aa9945f44f"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "api-and-interface-design": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "f8cb4ee59fe787bf94bfe40086ca4652d3cb738e16805d10acca2da3b80a001e",
       "skillPath": "skills/api-and-interface-design/SKILL.md",
-      "computedHash": "0d823e9ff32f529f21492a3fd7635fc75b43ff1eb1788d4be0974bfa42e22ae3"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "apple-design": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "4752d2d4207173cf812960e8c1308103aab1786a4919e571d6722653f56b9696",
       "skillPath": "skills/apple-design/SKILL.md",
-      "computedHash": "0d19303902efa64eace10e6b183eb29ef3220d424c1a7fd1eafc52adde216932"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "banner-design": {
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "sourceType": "github",
+      "computedHash": "78c53d99e35bbb0140fa55e9909e78c28b9e02e46ea8ca7a2574b2906d2d9391",
       "skillPath": ".claude/skills/banner-design/SKILL.md",
-      "computedHash": "f859a951ded1109a38bcc7f18faf4581f9adbf0550df7a11c013e77a5b229541"
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
     },
     "brainstorming": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "68dc20afa48ad6fd41b034a14cbe236adacbe8fb2fdb90fdd5b6efb381e2774e",
       "skillPath": "skills/brainstorming/SKILL.md",
-      "computedHash": "da48054155b36bfe3fc2ad24f97087af4a495e1b6a4e352233cc1a77550838e5"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "brand": {
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "sourceType": "github",
+      "computedHash": "b0b3a18a491d327e5655f069f0fdf85c3b60f8929e9ae98d5c03c69ed8bd8ade",
       "skillPath": ".claude/skills/brand/SKILL.md",
-      "computedHash": "bd65dbd8de679805d1ad740c74a41b4f831d08ff0240390a7ed2947c62a896b9"
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
     },
     "brand-guidelines": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/brand-guidelines/SKILL.md",
-      "computedHash": "c82f0b24cdcc7e2693a963d30c810558b7bb89ed84508b2328228d21256ef865"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "brandkit": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "c89a5763a53a705a6fb3a3af83796b10d2aa05faf7b8b8fe1db0589c454ba80e",
       "skillPath": "skills/brandkit/SKILL.md",
-      "computedHash": "735007879f5110aeae1e981a53fe74a12afde70347f9773dacd50e4697a091bf"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "browser-testing-with-devtools": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "4e76269b455e079e76f29e11fdd80c61a7dd6ef0ab12e26432ea1b782c0a245e",
       "skillPath": "skills/browser-testing-with-devtools/SKILL.md",
-      "computedHash": "4d2eceecc4549d78faa293a28c6a662d0c060dffbfa1b8805ee7572fffea1d9a"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "ci-cd-and-automation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "fbffe27b3bc3df30ba2895a71b87b2f032bb7b163de762bc8900f2673631c96d",
       "skillPath": "skills/ci-cd-and-automation/SKILL.md",
-      "computedHash": "f655c44b80ec36532fa058f7b94e7463330b8ccacda35eba05d85c677a4f6a7d"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "code-review": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "ce86b40a3d1648a0018b712f0c70704e6c2316b2a9b9e915ab116916a31273dc",
       "skillPath": "skills/engineering/code-review/SKILL.md",
-      "computedHash": "c2e0695f4d6bb9e1cc0b4c68d9965d062271cff387000fa59c1c2d31a18c25b8"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "code-review-and-quality": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "e03fe4f99d65c959547e3e5d65229fe56a8cdf19144b747d78ebebcfffb76346",
       "skillPath": "skills/code-review-and-quality/SKILL.md",
-      "computedHash": "895b57b6fa13a75d182472c1428621cc59fca373723c07c2372ab4ac96307186"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "code-simplification": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "48e59225ea45232623e47d35d4ac6028fb2f37a9fbbc0563313d67bab448f664",
       "skillPath": "skills/code-simplification/SKILL.md",
-      "computedHash": "e4c1f0c12274be9981e1301bfbb9b3112b63e2209413071728b132c9b4ee2f5b"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "constraint-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "6cbbb88bcec7893403d794ea0411a34ea3e913517a86fa86d2d0a1707a7095ba",
       "skillPath": "skills/constraint-driven-development/SKILL.md",
-      "computedHash": "e0c3de87307491dd225a5244299a043f5c55b8a292663873b42a65c7de628768"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "context-engineering": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "0b9e3d177ec4e42d9b39c76ef8ee751f88cce40e3879c785a1a8c6eeabc6119d",
       "skillPath": "skills/context-engineering/SKILL.md",
-      "computedHash": "7cea895d30d9b519abb3ddd7562d26ef91590ab4022d1460fed6ad70c264599a"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "debugging-and-error-recovery": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "f7390b705fa186b54fceae6faa77be7cb0ba1cf24c1dc4508c7c84ec149615f5",
       "skillPath": "skills/debugging-and-error-recovery/SKILL.md",
-      "computedHash": "b6888f4fa9b5d683b6ac912a881c57e2ba521e5b1099d9340413538efb23cb84"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "deprecation-and-migration": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "0f86b1fd18c377eb69fd1991046d49f0a848bd32f7318d1399020b79a6391cec",
       "skillPath": "skills/deprecation-and-migration/SKILL.md",
-      "computedHash": "5b6d695fac255087957d27b7006d5aba2dcafbfed0dd3bae93b10ae3a7547568"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "design": {
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "sourceType": "github",
+      "computedHash": "f357dddfa742bd25ccea19556a4d7a31c3bf620bdbfe1998ebdd5cbfb9e49b7c",
       "skillPath": ".claude/skills/design/SKILL.md",
-      "computedHash": "bb2e3ffee4b7b69e5a38ce08f6010ca79381d9f53b9dfadb33aee1ece6f1679a"
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
     },
     "design-auditor": {
-      "source": "ashutos1997/claude-design-auditor-skill",
-      "sourceType": "github",
+      "computedHash": "0cc3839a91919781c61ba63823723d26452abcdf3fdf618dfac54b499598cebd",
       "skillPath": "SKILL.md",
-      "computedHash": "d8ca43212a6729dbfb8288b9967b2c607eeb16512bd75c4234cfa8723b1b9648"
+      "source": "ashutos1997/claude-design-auditor-skill",
+      "sourceType": "github"
     },
     "design-md": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "a214568e811ed7f27a572e0079bf71b9b455637aec6fd817a942cc4aa33d6ffa",
       "skillPath": "plugins/stitch-utilities/skills/design-md/SKILL.md",
-      "computedHash": "44af3e6e89a42a765d9cebf943f1e2ff3cdf43d1958341eb43fb7b74116f6691"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "design-system": {
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "sourceType": "github",
+      "computedHash": "c30f4f976ec8caed7dd0074c7012b5f5e36cfd2c0a576fb04e7c10802305b86a",
       "skillPath": ".claude/skills/design-system/SKILL.md",
-      "computedHash": "5a3dbae4a3c2ad9f96323d9bfae926b3c21bb1e3b066aa067906f577a2ff2545"
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
     },
     "design-taste-frontend": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "44f5bbbf437a1d5d08f2540a3db55c2e930395cbdc029276819e942dc158217b",
       "skillPath": "skills/taste-skill/SKILL.md",
-      "computedHash": "899b84384f74f540ea5284d9b2e9234e050998b42eacc805410b518d4226c0b3"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "design-taste-frontend-v1": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "ee02c3e557cee17595d2e896de2e4e4e142dbc7c20fb7628534e352331634a0c",
       "skillPath": "skills/taste-skill-v1/SKILL.md",
-      "computedHash": "0a226c13d69639553cf8a7c40aa5527b026820f8ddaf7a6b263988e32ab44a27"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "diagnosing-superpowers": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "44d0295c3d59d6418f80c96e40d8e7b7ece99513ab6e63e5d04b1cf87cc5bbab",
       "skillPath": "skills/diagnosing-superpowers/SKILL.md",
-      "computedHash": "3bb0beb4fce3731bb541bce94a629a053598c4cf3a43e5af992202f2bac729f1"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "dispatching-parallel-agents": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "d799e464fdfb0edc80b3b7ad7cce03e64ee07fc5db231c988688a81438503659",
       "skillPath": "skills/dispatching-parallel-agents/SKILL.md",
-      "computedHash": "b011107f17188e0b2898bb1856b5bac8b49537cc86e737c82126558a235bd62a"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "documentation-and-adrs": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "a7fa200df9d2a41ac7cac858c4a78a26e220308488fbe25e376b7e755ffbc612",
       "skillPath": "skills/documentation-and-adrs/SKILL.md",
-      "computedHash": "85db994c5d2853bbd9ebdb8542e43d92b7229918a0c70126f0e94280ea1ceeec"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "docx": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/docx/SKILL.md",
-      "computedHash": "3b8f8cf1ca7a427607c78312655e95e21b5f8f2b06a1aad4dc5554cc90eb095c"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "doubt-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "bc1bb71936eb44e88bdae4699abe02756747eb8f36c2d38135721fa7f3d25085",
       "skillPath": "skills/doubt-driven-development/SKILL.md",
-      "computedHash": "f6f4c46da613b9631c666976169d5fdddafe33e072377824da224e8712abfb2c"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "emil-design-eng": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "d80dbb053bf35f3ef9f3ffe493054b76d93f4ae5e2c85a97ee1222677471a622",
       "skillPath": "skills/emil-design-eng/SKILL.md",
-      "computedHash": "87067d79205fdedc6d682891027dd9c7335486c4b4dc2e785638941a9d2e6061"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "enhance-prompt": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "db82ccce387dbe18310325d77e66d72f2d64948838dfb456103d558c58c62dbb",
       "skillPath": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
-      "computedHash": "28c47bcbc0e8d81f48fbbbe41d227efe4018a32c5d4674b0d052a70d215072d3"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "executing-plans": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "10498f7d8f182aa7c20577f979fe56509187ff9621acdeaf41233ba06a0e79d1",
       "skillPath": "skills/executing-plans/SKILL.md",
-      "computedHash": "8e1b5cfea8dc1660d4d7c86cf028f1f84bbcddd5d33ef0ff26a219de9d7f60d0"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "find-animation-opportunities": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "e62e151525e9269ab118aeeff57cc121aa2923091ff75a85c523a35a01fad20c",
       "skillPath": "skills/find-animation-opportunities/SKILL.md",
-      "computedHash": "c6b1d0f6d03a11f8772b1cef4ca5cc88301ae8641ac2697c85ffa87eb458e40a"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/find-skills/SKILL.md",
-      "computedHash": "b146008599c31057cef1c145774cea5d5afb30e8f43fa802e47a4b461419aaaf"
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
     },
     "finishing-a-development-branch": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "7e24d821d45b8f10773edd9f1a4be2fac90eedae4f8fc8e70e34e27e44d3f3c0",
       "skillPath": "skills/finishing-a-development-branch/SKILL.md",
-      "computedHash": "4f571e7befb8b0946d9d7770232c818812412e9ab1dfb811f847edfba1fc6275"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "e1481fcd7484d1bc55f2ca7170b788d7357821f5595d27e7132ec7df6841b0cf",
       "skillPath": "skills/frontend-design/SKILL.md",
-      "computedHash": "93f53fd1c0352d3d7ec17b8f73d7351bf76f4821e55d123c9d2abc2c53ba48e4"
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "frontend-slides": {
+      "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "computedHash": "1c6781287ffc504332ec81a61bc7766d2fcee8d2c99d76a463e53bba4c55b840",
+      "skillPath": "SKILL.md",
+      "source": "zarazhangrui/frontend-slides",
+      "sourceType": "github"
     },
     "frontend-ui-engineering": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "73a13aa14acf407518dccde3d021becac59e42e0a90a6a52a86dc53c3a279d12",
       "skillPath": "skills/frontend-ui-engineering/SKILL.md",
-      "computedHash": "22ee43d0367d2c3f611585eead5f0c413bcefa947da34b25a4935726ed76533e"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "full-output-enforcement": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "9f39bf2e92322e91e2446f709b44537aaee222949dd5860c56eccb50d66331b3",
       "skillPath": "skills/output-skill/SKILL.md",
-      "computedHash": "524f7c7950c3fde726101613f630140411c7d080e63be718687f4b38f919be81"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "git-workflow-and-versioning": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "860b88bf82d823eaed15b9b9fa9ce4273f94c7bdcf3aeaa3e6649eb578763d4b",
       "skillPath": "skills/git-workflow-and-versioning/SKILL.md",
-      "computedHash": "620a972a0163372c263bf3cd31e9766573353b6d93210ff34812e83c300fba89"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "gpt-taste": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "f0eefce6ce80f76a3645e0ad4cecfd45ef185fed1311e45b1b467d3fedc7bf52",
       "skillPath": "skills/gpt-tasteskill/SKILL.md",
-      "computedHash": "7bd1bfdda0e51016ca222693401a65fc0dd9bf9487e0bd5b1740ba510f6f963a"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "grill-me": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
       "skillPath": "skills/productivity/grill-me/SKILL.md",
-      "computedHash": "5e0c683385eafd83f106ac6c9d67dfbbfe5aa4b3fe65aad114eb1055a99c818f"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "grilling": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "485451958784497cd4c4dbea13cb5bbb579da58fac0d0e45f3bcb310fab68ac7",
       "skillPath": "skills/productivity/grilling/SKILL.md",
-      "computedHash": "a57d6b820c3b10700fd7de8ea1199bb0d42bc194df9f10baec4a6ed6a9686448"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "gsap-core": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "dfc8ba849fa8b81c8cc60964ee2a5fa8db4b2a2611801cf549a5b267b8284fa5",
       "skillPath": "skills/gsap-core/SKILL.md",
-      "computedHash": "b891c9ed42d9319685250231085ebe21538f2c844613b277b9dd2b3ff529a542"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "gsap-frameworks": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "25f2f1f85c3d7a6431623c50e894af58213cc96d4e6660564be80ca011b883f6",
       "skillPath": "skills/gsap-frameworks/SKILL.md",
-      "computedHash": "08b3917649997d53f94a9831b5db21afafafc89ee3a9a020d2471c69c336bdd6"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "gsap-performance": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "4dd4382cad329927a248fbe55c426901f2bf4f5c598db6ef5ec38c19861b829f",
       "skillPath": "skills/gsap-performance/SKILL.md",
-      "computedHash": "da73dbf11663abb1a880e1796367f84b19877db4a16186b36d1dce96fe0ce983"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "gsap-plugins": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "328b52a98e9704c0349ba2cee23a6a92376c06b6b1fd3e60e5c20395b55e25e8",
       "skillPath": "skills/gsap-plugins/SKILL.md",
-      "computedHash": "50a320904c3053a1a7d01ea95235944814d18c0b5958f17e38046504aa6078a8"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "gsap-react": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "35fd08f2cbfc945f1a8cdd39e232882a19e27781a4043ee1bc71f65432f03389",
       "skillPath": "skills/gsap-react/SKILL.md",
-      "computedHash": "255206fb6a4a079ad73b4a12e7c63197dc451a8549c7ac4e852b50ff74ef3bd6"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "gsap-scrolltrigger": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "c29c5a0fb1506a7f577fe68282eafc6df14b8d2b8ecd24f1f05836f5a0957b67",
       "skillPath": "skills/gsap-scrolltrigger/SKILL.md",
-      "computedHash": "358dd3381c74fc4be8db5a94e0cd008bf0fa7c1ccd45999671b0d61b9d9ffd9b"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "gsap-timeline": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "622140f48b7aa6bcf2f4d4c050b8fa20effa533688a1650854f5ffc1be169a0b",
       "skillPath": "skills/gsap-timeline/SKILL.md",
-      "computedHash": "e7c07909bb427f74e1bda1ff716bd97ae166269382f7abbd649c0d1ba8f6e0ec"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "gsap-utils": {
-      "source": "greensock/gsap-skills",
-      "sourceType": "github",
+      "computedHash": "d05b56284eea0118d481b8c673aff27cae66199282995bfe78315785f561002d",
       "skillPath": "skills/gsap-utils/SKILL.md",
-      "computedHash": "72af4a036d417d6eaef7478eca2f28e760631fb78db822ba34a9c706797aab62"
+      "source": "greensock/gsap-skills",
+      "sourceType": "github"
     },
     "handoff": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "f60a2c3688379b7a306b3a7b8dd4120eab39da44c74fa2cb62d6424935f04aa7",
       "skillPath": "skills/productivity/handoff/SKILL.md",
-      "computedHash": "00e2d31992d62490083ed2fa2fc2a4418362f765875a59e7a3dc52836f826ab2"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "high-end-visual-design": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "d5f1d07d14b1e72454e49c4de69adc65022f4eda0126e1902b84a2e0c3fec47b",
       "skillPath": "skills/soft-skill/SKILL.md",
-      "computedHash": "f730e4132775f13eea19e3dc39afc6bb453cfc0498872b127ad8f0d47cfd802d"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "huashu-design": {
-      "source": "alchaincyf/huashu-design",
-      "sourceType": "github",
+      "computedHash": "db06755469cafbae8e8daac04c823b8216e08b7d3eb09eebb0f0a88c4c0150dc",
       "skillPath": "SKILL.md",
-      "computedHash": "362f9cf263a9cf85133a5910714f26a5bde3bc72ce2ad02e0da793e06a75ccee"
+      "source": "alchaincyf/huashu-design",
+      "sourceType": "github"
+    },
+    "humanizer": {
+      "commit": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+      "computedHash": "9ff4b24ec9cb57bfe76ac7d378a954de88d338a15a6cb6869ed9942f870c52f2",
+      "skillPath": "SKILL.md",
+      "source": "blader/humanizer",
+      "sourceType": "github"
     },
     "hyperframes": {
-      "source": "heygen-com/hyperframes",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/hyperframes/SKILL.md",
-      "computedHash": "7ddbb928a3674e5e1821b13055e784f261edcd6ff9bf61e5f1fdffaab307a58b"
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
     },
     "idea-refine": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "f93acea3b4a197e2fda976bc9b7aa1aafedfd819fe190c7b33e70eaf745820fb",
       "skillPath": "skills/idea-refine/SKILL.md",
-      "computedHash": "f4400771e231aeaa6d954cc41ea5845b71d96d8f4d1df5e312849cd75bff97dd"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "image-to-code": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "95eb38f750f046fafe47f4c053f2a075ed07f2ae1925774a6f435c81f503fba8",
       "skillPath": "skills/image-to-code-skill/SKILL.md",
-      "computedHash": "3d2ac14d956fdafc5500d2108b90895e134d847f9f199e7f1d18bf1f814cf7c8"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "imagegen-frontend-mobile": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "bf3296b937c3fd58c9d1531983bb339ec86d612fe6db7eb5bb48935c838b27d3",
       "skillPath": "skills/imagegen-frontend-mobile/SKILL.md",
-      "computedHash": "7c1d1dc59cd0df4063b8621af543bf5dea1d576b261507e17b0323c69680b048"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "imagegen-frontend-web": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "5494a06e7bd76130ffad8d1f36d26fe28cdd53f3ba27f2f9f4525e487dc1b1bd",
       "skillPath": "skills/imagegen-frontend-web/SKILL.md",
-      "computedHash": "27255c7c50181e58add156b2aa2bd5325285b85f04027e4c8b73742d98d7be0a"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "impeccable": {
-      "source": "pbakaus/impeccable",
-      "sourceType": "github",
+      "computedHash": "7a9a5e9aa9ddafaf2d6e806ed4817aa5682aef803392a3bd15491f461283d02e",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
-      "computedHash": "2c2fc9eebe11e8a97b009843a147c2ce4cad4b140fa352498128ab8a5ca63f94"
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
     },
     "improve-animations": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "d1fd903616de3877eb28102be78a19f0585f09e073d719dae2485960317e8c87",
       "skillPath": "skills/improve-animations/SKILL.md",
-      "computedHash": "9cd956e91139211efa5e17fc5e1675b9a3f711ef38cbc92aa8f3fa5b626b7e12"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "incremental-implementation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "62ef93c6389f110af49ed4fad1fe2c27d3d9dd2d8fe0d0f6db089489c3d4aac3",
       "skillPath": "skills/incremental-implementation/SKILL.md",
-      "computedHash": "bb1198705f46dc9ff75fb5685a7a872de5924d743b44eb202135f5046750ab7e"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "industrial-brutalist-ui": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "5a181aaf5fcacff516dbc4773eca28d8cca472733b2b22687c9bf8d10ea73365",
       "skillPath": "skills/brutalist-skill/SKILL.md",
-      "computedHash": "e66e5a2a8b73cef79ab6546459c665e8b983645689c5f3772f7eed8b9f1e8e0e"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "interview-me": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "68615337944c1d56cd9db6b934e247ff1d67600dd9db3d41cc9bf7236b9d986c",
       "skillPath": "skills/interview-me/SKILL.md",
-      "computedHash": "4229002dd862e6e037c8a01c3e31d9af097465c58b2c3611912edb2af005f303"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "minimalist-ui": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "6fe7616c22141da6f52a9d7d55521d08c519d7de595f154d1d6358ecb988c9be",
       "skillPath": "skills/minimalist-skill/SKILL.md",
-      "computedHash": "7e88897e0371184e97a82b8d9ef080323c13f21eb067b58ef71eb05173a08ac2"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "observability-and-instrumentation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "71661b8e1558d7eed8cdf93bfb731da1c3afed9b895b049ecf92792af0d8a364",
       "skillPath": "skills/observability-and-instrumentation/SKILL.md",
-      "computedHash": "e5eba32f952a29d20c0383728a9505d0ca2a90f1d8d075603e53804b441b2dd2"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "performance-optimization": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "cfa0c39804554198a33e3beb2b0f920a1b468bb2e066822e1d08f4abeda3db33",
       "skillPath": "skills/performance-optimization/SKILL.md",
-      "computedHash": "276aec00aaabae98f4bd6d565745378b498e0d11688315f32179587746b93805"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "pick-ui-library": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "cbfae520514ad32123b55dc8e7fd28ab909ee1ace522744b4e4d447238e04cd9",
       "skillPath": "skills/pick-ui-library/SKILL.md",
-      "computedHash": "1a0a6819d13fb5361cf5cdc923f46a1effc37cb61ecb908419eedb0e11f428fe"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "planning-and-task-breakdown": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "11b51e8874c451ef4d0d18f4a56f9210310f5364cc1b176a7df1ff36014cef41",
       "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
-      "computedHash": "0dc14a1402cdabd376f2d81d2225fcb4a18ee63d58b945ff83affeb024285b8f"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "pptx": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/pptx/SKILL.md",
-      "computedHash": "2275e4d8dba1790d52f6619b3e2fed04edc948beef545a2ad18e4a1be644426d"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "prototype": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "77681eb9f09521896cf4246247857fd28a8fabdb89de7f865d281e05ba299196",
       "skillPath": "skills/prototype/SKILL.md",
-      "computedHash": "b1216a31a08fb02871f5b4ace7f31d0a1e2d9c86ddca74a37ed97d975f7bcaa2"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "react-vite-dashboard": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "51579332c6abffcbf325e91a63468f4fd44216abc2187ad24ead213fe8f19800",
       "skillPath": "plugins/stitch-build/skills/react-vite-dashboard/SKILL.md",
-      "computedHash": "b6f866588eb36baf119a57c529bff89bdce9d1b8d3b608f0e4f8c39e09af5195"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "receiving-code-review": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "528d336858d6f7d22cfcb887a249409ce682cb7d37a939cb15a82f2576a35876",
       "skillPath": "skills/receiving-code-review/SKILL.md",
-      "computedHash": "59361179fc9225173e0c145ffd9bafbf9fdbf8b43ce3dc308497a0b4f83a6063"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "redesign-existing-projects": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "a462c359ad5d5d2d96d18f9c1d2abefdf08318a1ec78f7852660d51ae098be4f",
       "skillPath": "skills/redesign-skill/SKILL.md",
-      "computedHash": "47eced3e960a2c961d3cbee11fa1216264f589344b586a5cbd03967cd6b9c54b"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "remotion": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "394d5cfcb175f4db20c7e2a45ee8580f72c5c81d1c409a0b0a73fb33956e0921",
       "skillPath": "plugins/stitch-build/skills/remotion/SKILL.md",
-      "computedHash": "86c72dff442c4f725107924f48298391e33eaf9788f0faefe360f3061b25fcec"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "requesting-code-review": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "32bcc25e8c3315d0150f646ee0067c9d4bfbc7719c34012db9c202e17cce8a14",
       "skillPath": "skills/requesting-code-review/SKILL.md",
-      "computedHash": "b095ac8c980339436b41de9989328f3f288f2e2a70452df28452bbeb6531d604"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "review-animations": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
+      "computedHash": "afcbbacb346bc1ac4e0098ed90cfe53df4b95abcde752fb4865adc815b6c0636",
       "skillPath": "skills/review-animations/SKILL.md",
-      "computedHash": "6f8d633d7884c1390eff7af4bfaf7a450e798f117e1d49a555e00819dc877f64"
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
     },
     "scroll-world": {
-      "source": "oso95/scroll-world",
-      "sourceType": "github",
+      "computedHash": "ca5e49b821f551c037255c106d807f4ae792da2344a8e18e49a3925f650621d9",
       "skillPath": "skills/scroll-world/SKILL.md",
-      "computedHash": "07ad6d6bad1e154a271e7bf1ef582b4e56c892caba56aff2674e761dc34c6859"
+      "source": "oso95/scroll-world",
+      "sourceType": "github"
     },
     "security-and-hardening": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "4970681073e6138c4cec8eca31546187f47723a61a7f1204710ae86d9f704517",
       "skillPath": "skills/security-and-hardening/SKILL.md",
-      "computedHash": "f79bc2010272830c6d65400cfa5e860edc37af8607f1439a0a88aa3cea111ef1"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "security-review": {
-      "source": "getsentry/skills",
-      "sourceType": "github",
+      "computedHash": "4af8c6b37142b46cbbca40d5f5e6c505699b8785486a7306faf1b79dcce7ff47",
       "skillPath": "skills/security-review/SKILL.md",
-      "computedHash": "50b86d2020a367c207ee902881321d4491ea516bb48622724a06d097aaa26e66"
+      "source": "getsentry/skills",
+      "sourceType": "github"
     },
     "shadcn-ui": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "68892074fed6be5d4a1e09f27f9a0f67ed51ed379c68f654676ddb2bd0c80ae5",
       "skillPath": "plugins/stitch-build/skills/shadcn-ui/SKILL.md",
-      "computedHash": "57e2cc881eb395418d28f1529e2d453b85f1d77a8de000c8af59512fab7b318d"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "shipping-and-launch": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "ae9b095cfb74edd0d2b63c24aaca99e5a2f95b50527a7508841b501eabd3820a",
       "skillPath": "skills/shipping-and-launch/SKILL.md",
-      "computedHash": "a65272010c824f6b17a2b11be8fdbf7f99d489be9885a295ab0e861102299803"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "slides": {
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "sourceType": "github",
+      "computedHash": "8ac362d2a8be33de40b24c9be971d486898ddd4156a73ee7a59e8b33e149512e",
       "skillPath": ".claude/skills/slides/SKILL.md",
-      "computedHash": "a2b3559b58afc484548e1eb359e20495d11cf12b90da7c1fbba50efed9a70340"
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
     },
     "source-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "60cff6e7bfaeebf37929399786730b260ea0441b23e1a05fdb4d7244eac3fae4",
       "skillPath": "skills/source-driven-development/SKILL.md",
-      "computedHash": "1397b7866630cda47bb5659d1ebb250012ca930c8217bf12b78200345f3328f6"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "spec-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "e1ac9b69a18c946b903623ea9a07953e783758c60274bf63bea713b54504bed4",
       "skillPath": "skills/spec-driven-development/SKILL.md",
-      "computedHash": "6ecb6a4920d1ae2ce03b81d69a06e3855008c669082afd830bf2c49a5b44abf6"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "stitch-design-taste": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
+      "computedHash": "b0fed0044377622a841738e7742bc99d5afbae288e9e0c0021707cc401bb63b1",
       "skillPath": "skills/stitch-skill/SKILL.md",
-      "computedHash": "c96b580192b34167efa01f460bbc669ff4315cf97f3cf6ff85ded8029aa720b8"
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
     },
     "stitch-loop": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "23e76b90139337f40e9fe270144e34942215a8f896183dbf62f0454b872ee4c2",
       "skillPath": "plugins/stitch-utilities/skills/stitch-loop/SKILL.md",
-      "computedHash": "cf47da05045ce0c11f1a8b21dc4ef9bbfed0122d68548a48786cb1608257d574"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::code-to-design": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "2f626be54b0cd9689be1a46304e23c648ad022096280b0c4219872f60bb65fcf",
       "skillPath": "plugins/stitch-design/skills/code-to-design/SKILL.md",
-      "computedHash": "fd1fbd02438f0de130ca5ba1ee820bea147244764d1ddd6018122b9bce6bd202"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::extract-design-md": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "4e617be855bea0b915c64a7ee342fcf86acc42d83879823a1e647f8d3664fd18",
       "skillPath": "plugins/stitch-design/skills/extract-design-md/SKILL.md",
-      "computedHash": "1c53df54291fb64eb19477110defb369565a408d4ea7a5477e1130168ec90af8"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::extract-static-html": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "370b53aa1d30ae3a535c6260b742d2fdfbc62fb10e7ff2840888ba04f2ea89a2",
       "skillPath": "plugins/stitch-design/skills/extract-static-html/SKILL.md",
-      "computedHash": "6ddd90a8d1360d765a228749c3b4001b0c9631190cb8571fa6678707ae847454"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::generate-design": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "4372b0abfe5775a0e2c77317a794d0c01e72ee68e989b5bca790495dde0f7136",
       "skillPath": "plugins/stitch-design/skills/generate-design/SKILL.md",
-      "computedHash": "b854eb1747fbd02220bb7323590030fa644b8de126f8f6311749905ea09d7ae9"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::manage-design-system": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/stitch-design/skills/manage-design-system/SKILL.md",
-      "computedHash": "0a2ff4062197344c76c418f0a8ee09b15fb644565825ecbe4fd7598b06fe14e7"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::react-components": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "cc135decbef91015d5ff43da5f8f7101f0980dc29d54767e0c1aa805e63552ed",
       "skillPath": "plugins/stitch-build/skills/react-components/SKILL.md",
-      "computedHash": "a0dbfa0ed6c0425a175ec25460625f7cdabfdb034b09f523f4d06d8cdb09f5b7"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::react-native": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "9f678b5793a7373628fefd98f4c9c5b5694427e4e0701a1700dbfbd68d3b9a59",
       "skillPath": "plugins/stitch-build/skills/react-native/SKILL.md",
-      "computedHash": "8fb779a0449a4dd0e9fe4b8b78973033f5977716903c2e291f896bf43c392411"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "stitch::upload-to-stitch": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "e2f0b63bce2964dc636e64569ce1d7bbb6ce4a594f083cd19ae3862eb19e9f1a",
       "skillPath": "plugins/stitch-design/skills/upload-to-stitch/SKILL.md",
-      "computedHash": "1e7912e1fe7cdb731b5d74e7e20098bafcfdd60f41d51cd1615df01fae0ef14f"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "subagent-driven-development": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "3719e43307c2f1a30020f78ae3e7f4020fbe33c523a862612dca984ba526cd58",
       "skillPath": "skills/subagent-driven-development/SKILL.md",
-      "computedHash": "eb19d7078aeabe22efa59d74b1141d40a4e3d8be4f5c7a3a4f8d7998abf50f5b"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "systematic-debugging": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "ceb6a7a4cb02402360846cd466df67a8c6eaa3c5b1e97d1b419b5ba2ceeb734c",
       "skillPath": "skills/systematic-debugging/SKILL.md",
-      "computedHash": "276fb0aadb002ab930cc2a56de89e16995a2e3e70b33587652bf0a5fb123148d"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "tailwind-4-docs": {
-      "source": "lombiq/tailwind-agent-skills",
-      "sourceType": "github",
+      "computedHash": "263961b82698e3defdb26dd6a1b7328044517e67a3bbe91c1b33bb2a4273f4ee",
       "skillPath": "skills/tailwind-4-docs/SKILL.md",
-      "computedHash": "4900f575f24641b1af459cda37cbb8438ecf3f8f1a63148384197cb730895093"
+      "source": "lombiq/tailwind-agent-skills",
+      "sourceType": "github"
     },
     "taste-design": {
-      "source": "google-labs-code/stitch-skills",
-      "sourceType": "github",
+      "computedHash": "4ff03a5f77abd909807af1f9921266483caf14eed4f1228bcfc3b4fa93bda4b4",
       "skillPath": "plugins/stitch-utilities/skills/taste-design/SKILL.md",
-      "computedHash": "3772ea408777070865890e10d693118baa1e1de14ee5bacdf6ab46fdea7359bb"
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
     },
     "tdd": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "e3e0f78ff1c2d52ffefa0378baa1e80e129d359288cf9a56f4e59afcd2aac86c",
       "skillPath": "skills/engineering/tdd/SKILL.md",
-      "computedHash": "535d1a6f3bd5bded8971e7e4ea76538907cbff6b6d32c39cf97b669869dcd383"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "test-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "60f294cc1ededf0d006811f4be199a415493fc048b6058c5b66193fba114a173",
       "skillPath": "skills/test-driven-development/SKILL.md",
-      "computedHash": "3685f4d68f60c5fe97674a069bf589e6723e5196961fca68a26d40b319a4841d"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "to-spec": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "eb934b5eda9523c7853a2741544bd4721ee1bea471f5a04f8397827f67bdbdda",
       "skillPath": "skills/engineering/to-spec/SKILL.md",
-      "computedHash": "0ee8caf20fc7df94db53e76f42588fb01eee88c6f8dc97e7a3a0565be8978e74"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "to-tickets": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "computedHash": "17496514c92954f68eacdf2b1221e2ddb39fa231b83f03c70bc7d4422f704b2d",
       "skillPath": "skills/engineering/to-tickets/SKILL.md",
-      "computedHash": "f7d1bca83f85e4880eec5ed4fe0bff5b8ad1ba14f1e0b17dd0f6d9235a461ec4"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "ui-styling": {
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "sourceType": "github",
+      "computedHash": "6b4b44bed58fb69dc48425be0245f971503264d2940350251200b6b1b1f79e18",
       "skillPath": ".claude/skills/ui-styling/SKILL.md",
-      "computedHash": "e10b225db04fdfd893fdda2b9ed893c315f9dee5693494743d57b02066e96a51"
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
     },
     "ui-ux-pro-max": {
-      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
-      "computedHash": "ce0af583006d2fd4731663adc50c0a5df1121f0d49a5bb9c308eca4ee295c60a"
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
     },
     "using-agent-skills": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
+      "computedHash": "64ee1ea9d458df9cd5cdbf40dd0961a0322d9be6b85e45f9de8abae65b4fe7b1",
       "skillPath": "skills/using-agent-skills/SKILL.md",
-      "computedHash": "4221dc84c943696829025a42c7961b257afdb8f1ba20af42463434a0d9c03812"
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
     },
     "using-git-worktrees": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "b69324cb5e5ba5b846fc2ae2811616008dc6f19858245100e472713190d4c9e4",
       "skillPath": "skills/using-git-worktrees/SKILL.md",
-      "computedHash": "48c8a1040e378e0cb7208107294e3afa9067b9370c3f33b49a443eb6b7528b0d"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "using-superpowers": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "6a9104fac7e16c3cec2bc118943aefd331cac35b4cfabd427cea4dc16337c6a5",
       "skillPath": "skills/using-superpowers/SKILL.md",
-      "computedHash": "ef8670c2a2d8e2f6ed52d6f3219759903300ca13afc5ec2e25826a735112562b"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "verification-before-completion": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "09b0e3a4689c1c38a3b8fc6ef57a1d4165aa33c0013d546dbde9dd348941a319",
       "skillPath": "skills/verification-before-completion/SKILL.md",
-      "computedHash": "b529822bdac4b197b180fe12225cff86b930b65910435103c10622df7f041651"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "web-design-guidelines": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "computedHash": "f3bc47f890f42a44db1007ab390709ec368e4b8c089baee6b0007182236ac474"
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
     },
     "web-interface-design": {
-      "source": "ratacat/claude-skills",
-      "sourceType": "github",
+      "computedHash": "087840008b0b979bb8ba9892932a064d36b355cae7bee5addfb5a303792d3d55",
       "skillPath": "skills/web-interface-design/SKILL.md",
-      "computedHash": "67b35745f2a8d56dfe0429a9727523f081aaedcccf7ab11e078c4c1e676c251b"
+      "source": "ratacat/claude-skills",
+      "sourceType": "github"
     },
     "webapp-testing": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/webapp-testing/SKILL.md",
-      "computedHash": "3f14af7f5690695209c22fbf8c8d133769a86d64892602c09bb13f135e14e857"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "writing-plans": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "ef082ddb5354d736059397133b3682e8a0c85c57906affe47c9da354cbb7c91e",
       "skillPath": "skills/writing-plans/SKILL.md",
-      "computedHash": "c2647b5bf067be353a893e5a39a632cbbeb7ad81e61fa5ae227ece5490029073"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "writing-skills": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
+      "computedHash": "50d87a4c2c6a9d60156ccfdbe844e0a11678968157e494a8a8c02377c273483a",
       "skillPath": "skills/writing-skills/SKILL.md",
-      "computedHash": "7fe2d3c93865d88b5ee1ae0e20637bce31f4d9a43822ed26c7064628bed792ec"
+      "source": "obra/superpowers",
+      "sourceType": "github"
     },
     "xlsx": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/xlsx/SKILL.md",
-      "computedHash": "cb7fba2177d0d35d14b3244272b25d1b05246e99b3468a087fe06c84193dbd20"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
